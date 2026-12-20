@@ -1,0 +1,21 @@
+{
+  "version": "2.6.2",
+  "release_version": "1.0.0",
+  "released_at": "2027-12-20",
+  "summary": {
+    "title": "NusaMart",
+    "owner": "Evo",
+    "description": "",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 3,
+    "reviewer": "Karisa",
+    "threatTop": 0
+  }
+}
